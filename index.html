@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Smooth Image Slider</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="slider-shell">
+    <header class="slider-header">
+      <div>
+        <p class="eyebrow">explore the world</p>
+        <h1>Fluid image slider</h1>
+      </div>
+      <div class="counter" aria-live="polite">
+        <span id="currentSlide"></span> / <span id="totalSlides"></span>
+      </div>
+    </header>
+
+    <section class="slider" aria-label="Smooth image slider">
+      <div class="viewport" id="viewport">
+        <div class="track" id="track"></div>
+
+        <div class="nav" aria-label="Slider controls">
+          <button class="icon-btn" id="prevBtn" type="button" aria-label="Previous slide">&#10094;</button>
+          <button class="icon-btn" id="nextBtn" type="button" aria-label="Next slide">&#10095;</button>
+        </div>
+
+        <div class="progress" aria-hidden="true">
+          <span id="progressBar"></span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="dots" id="dots" aria-label="Choose slide"></div>
+        <button class="play-toggle" id="playToggle" type="button" aria-pressed="false">Pause</button>
+      </div>
+    </section>
+
+    <div class="thumbs" id="thumbs" aria-label="Slide thumbnails"></div>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
