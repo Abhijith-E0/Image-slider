@@ -19,6 +19,12 @@ A modern and responsive image slider built using **HTML**, **CSS**, and **JavaSc
 
 ---
 
+## Live Demo
+
+live link : https://abhijith-e0.github.io/Image-slider/
+
+---
+
 ## Built With
 
 - **HTML5**
@@ -45,14 +51,6 @@ image-slider/
   └── script.js
 
 ```
----
-## Live Demo
-
-live link : 
-
-
-
----
 
 ## Preview
 
