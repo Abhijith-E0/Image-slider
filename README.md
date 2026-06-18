@@ -63,9 +63,3 @@ The slider showcases beautiful travel destinations with:
 This project is licensed under the MIT License.
 
 ---
-
-## Author
-
-Developed as a frontend practice project using HTML, CSS, and JavaScript.
-
-If you like this project, consider giving it a star on GitHub!
