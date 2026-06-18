@@ -45,6 +45,14 @@ image-slider/
   └── script.js
 
 ```
+---
+## Live Demo
+
+live link : 
+
+
+
+---
 
 ## Preview
 
